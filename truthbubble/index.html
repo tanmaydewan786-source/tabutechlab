@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="TruthBubble AI: an AI-assisted verification layer for claims, sources, and context.">
+<meta name="description" content="TruthBubble AI: an AI-powered app for verifying claims, sources, and context.">
 <meta name="theme-color" content="#050b0c">
 <meta property="og:title" content="TruthBubble AI · Tabutech Labs">
-<meta property="og:description" content="TruthBubble AI: an AI-assisted verification layer for claims, sources, and context.">
+<meta property="og:description" content="TruthBubble AI: an AI-powered app for verifying claims, sources, and context.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tabutechlabs.com/truthbubble/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='7' fill='%23050b0c' stroke='%23f2a541' stroke-width='2.5'/%3E%3Crect x='10' y='10' width='12' height='12' rx='3' fill='none' stroke='%235fd3c2' stroke-width='2.5'/%3E%3C/svg%3E">
@@ -169,8 +169,8 @@ p{max-width:65ch}
 .ring::before{content:"";position:absolute;inset:0;border-radius:50%;border:14px solid var(--saffron);box-shadow:0 0 70px #f2a54166,inset 0 0 30px #f2a54144;transform:scale(var(--s,.7));transition:transform var(--d,4s) cubic-bezier(.45,0,.55,1)}
 .ring b{font-family:var(--display);font-weight:300;font-size:1.6rem;position:relative}
 .ring small{display:block;font-family:var(--mono);font-size:.72rem;color:var(--muted);text-align:center}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px;flex-wrap:wrap}
-.seg button{background:none;border:0;color:var(--muted);font:500 .85rem var(--body);padding:8px 14px;border-radius:999px;cursor:pointer}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:22px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{background:none;border:0;color:var(--muted);font:500 .85rem var(--body);padding:8px 14px;border-radius:18px;cursor:pointer;text-align:left}
 .seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
 @media (max-width:640px){.spec{grid-template-columns:1fr}}
@@ -294,9 +294,9 @@ footer{position:relative;z-index:2;border-top:1px solid var(--line);background:r
     <div class="foot">
       <div>
         <a class="logo" href="/"><span class="logo-mark"><i></i></span>Tabutech Labs</a>
-        <p class="muted" style="margin-top:14px;font-size:.92rem">A technology research and engineering company, building patent-pending products and delivering the same capability to our partners.</p>
+        <p class="muted" style="margin-top:14px;font-size:.92rem">We develop our own technology products and help businesses build software and digital solutions.</p>
       </div>
-      <div><h4>Company</h4><ul><li><a href="/about/">About us</a></li><li><a href="/team/">Team</a></li><li><a href="/team/#team-careers">Careers</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/about/">About us</a></li><li><a href="/team/">Team</a></li><li><a href="/team/#team-careers">Careers</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li></ul></div>
       <div><h4>Products</h4><ul><li><a href="/truthbubble/">TruthBubble AI</a></li><li><a href="/shivastras/">Shivastras</a></li><li><a href="/products/">All products</a></li></ul></div>
       <div><h4>Follow</h4><ul>
         <li><a href="https://www.linkedin.com/company/tabutechlabs/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
@@ -306,7 +306,7 @@ footer{position:relative;z-index:2;border-top:1px solid var(--line);background:r
       </ul></div>
     </div>
     <div class="big-word" aria-hidden="true">next 100+ years</div>
-    <div class="fine"><span>© 2026 Tabutech Labs Pvt Ltd · India</span><span>तकनीक से प्रगति · Progress through technology</span></div>
+    <div class="fine"><span>© 2026 Tabutech Labs Pvt Ltd · India</span><span>तकनीक से प्रगति · Moving forward through technology</span></div>
   </div>
 </footer>
 
@@ -339,7 +339,7 @@ const svc = [
   ["mobile","Mobile app development","Native and cross-platform apps for iOS and Android, designed for daily use.",["iOS","Android","Flutter"]],
   ["saas","SaaS product development","Multi-tenant platforms with billing, auth and analytics, built to scale from day one.",["Multi-tenant","Billing","Cloud"]],
   ["hw","Hardware integration","Firmware, sensors and connected devices that talk cleanly to your software stack.",["IoT","Firmware","BLE"]],
-  ["market","Market research","Evidence before engineering: user interviews, competitive maps and opportunity sizing.",["Discovery","Sizing","Validation"]],
+  ["market","Market research","Evidence before engineering: user interviews, competitive maps, and measuring how big the opportunity is.",["Discovery","Sizing","Validation"]],
   ["ai","AI & applied research","Applied machine learning, LLM systems and verification pipelines grounded in real data.",["LLMs","NLP","Evaluation"]],
   ["qa","QA & test automation","Automated test suites and release gates so every build ships with confidence.",["E2E","CI/CD","Load tests"]],
 ];
@@ -351,20 +351,20 @@ home: () => `
 <div class="wrap">
   <section class="hero">
     <p class="eyebrow">Technology research & engineering · India</p>
-    <h1><span class="line">Striving to</span><span class="line">build the</span><span class="line"><em>next 100+ years…</em></span></h1>
-    <p class="lede">Tabutech Labs is a technology research and engineering company, building patent-pending products and delivering the same capability to our partners.</p>
-    <div class="btns"><a class="btn primary" href="/contact/">Connect with us ${arrow}</a><a class="btn" href="/products/">Explore our products</a></div>
-    <div class="motto"><b>तकनीक से प्रगति</b><span>Progress through technology</span></div>
+    <h1><span class="line">Building technology</span><span class="line"><em>for the future.</em></span></h1>
+    <p class="lede">At Tabutech Labs, we develop our own technology products and help businesses build software and digital solutions. We're a growing team exploring new ideas, solving problems and turning technology into something useful.</p>
+    <div class="btns"><a class="btn primary" href="/products/">Explore our products ${arrow}</a><a class="btn" href="/contact/">Connect with us</a></div>
+    <div class="motto"><b>तकनीक से प्रगति</b><span>Moving forward through technology</span></div>
   </section>
 </div>
 <div class="ticker" aria-hidden="true"><div class="ticker-track">${["Software","Web","Mobile","SaaS","Hardware","Market research","Applied AI","QA automation"].concat(["Software","Web","Mobile","SaaS","Hardware","Market research","Applied AI","QA automation"]).map(x=>`<span>${x}</span>`).join("")}</div></div>
 <div class="wrap">
   <section>
     <p class="eyebrow">Our products</p>
-    <div class="split" style="align-items:end;margin-bottom:36px"><h2>Two products, one lab: <em>trust</em> and <em>calm</em>.</h2><p class="muted">We build our own patent-pending products first, then bring the same research and engineering capability to partners.</p></div>
+    <div class="split" style="align-items:end;margin-bottom:36px"><h2>Two products, one lab: one <em>verifies what's true</em>, the other helps you <em>find calm</em>.</h2><p class="muted">We build our own patent-pending products first, then bring the same research and engineering capability to partners.</p></div>
     <div class="grid g2">
-      <a class="glass prod-card tilt" href="/truthbubble/"><span class="orb tb pop"></span><span class="tag">AI · Flagship</span><h3>TruthBubble AI</h3><p class="muted" style="margin:0">An AI-assisted verification layer for claims, sources, and context.</p><span class="go">View product →</span></a>
-      <a class="glass prod-card tilt" href="/shivastras/"><span class="orb sh pop"></span><span class="tag">Wearable · Concept</span><h3>Shivastras</h3><p class="muted" style="margin:0">A screen-free wearable concept for meditation and conscious breathing.</p><span class="go">View product →</span></a>
+      <a class="glass prod-card tilt" href="/truthbubble/"><span class="orb tb pop"></span><span class="tag">AI · Flagship</span><h3>TruthBubble AI</h3><p class="muted" style="margin:0">An app that helps you verify claims, sources, and context.</p><span class="go">View product →</span></a>
+      <a class="glass prod-card tilt" href="/shivastras/"><span class="orb sh pop"></span><span class="tag">Wearable · Concept</span><h3>Shivastras</h3><p class="muted" style="margin:0">A screen-free wearable and companion app for meditation and conscious breathing.</p><span class="go">View product →</span></a>
     </div>
   </section>
   <section>
@@ -375,9 +375,9 @@ home: () => `
   </section>
   <section>
     <div class="stat-row">
-      <div class="glass stat tilt"><b class="pop">100+</b><span>The time horizon we design for, measured in years</span></div>
-      <div class="glass stat tilt"><b class="pop">2</b><span>In-house products in development, both patent-pending</span></div>
-      <div class="glass stat tilt"><b class="pop">8</b><span>Engineering and research disciplines offered to partners</span></div>
+      <div class="glass stat tilt"><b class="pop">100+</b><span>Years we design our systems to last</span></div>
+      <div class="glass stat tilt"><b class="pop">2</b><span>Patent-pending products built in-house</span></div>
+      <div class="glass stat tilt"><b class="pop">8</b><span>Disciplines available to partners</span></div>
     </div>
   </section>
   <section>
@@ -396,19 +396,10 @@ about: () => `
   <section class="hero" style="min-height:auto;padding-block:96px 48px">
     <p class="eyebrow">About us</p>
     <h1>A lab built for <em>the long view.</em></h1>
-    <p class="lede">Tabutech Labs Pvt Ltd is a technology research and software engineering company dedicated to building next-generation artificial intelligence solutions, SaaS platforms, and digital applications.</p>
+    <p class="lede">Tabutech Labs Pvt Ltd is an Indian technology research and software engineering company. We build AI-powered verification systems, multi-tenant SaaS platforms, and connected hardware, starting with our own products, then offering the same capability to partners.</p>
   </section>
   <section style="padding-top:0">
-    <div class="split">
-      <div>
-        <p class="big-quote">We specialise in <em>information processing</em>, automated verification systems and data-driven platforms designed to solve real-world problems.</p>
-      </div>
-      <div class="muted" style="display:grid;gap:16px">
-        <p style="margin:0">Starting with our flagship product, TruthBubble AI, our lab focuses on enhancing digital trust, decision-making and productivity.</p>
-        <p style="margin:0">Tabutech Labs is committed to continuous innovation, turning cutting-edge technology into scalable, proprietary products that empower users and enterprises.</p>
-        <p style="margin:0">We research societal and industrial challenges, develop solutions in-house, and commercialise them, then offer that same capability to partners who need it.</p>
-      </div>
-    </div>
+    <p class="big-quote">Our focus is narrow: systems that <em>verify information</em>, platforms that process it at scale, and devices that use it to improve daily life.</p>
   </section>
   <section>
     <div class="glass century">
@@ -424,15 +415,15 @@ about: () => `
     <div class="grid g4">
       <article class="glass card tilt"><span class="tag pop">Research first</span><h3>Evidence before code</h3><p>We study the problem and the people before writing a line, so we build the right thing.</p></article>
       <article class="glass card tilt"><span class="tag pop">Ownership</span><h3>Proprietary by design</h3><p>We build and protect our own IP. Two products are already patent-pending.</p></article>
-      <article class="glass card tilt"><span class="tag pop">Trust</span><h3>Verifiable systems</h3><p>Software should show its work. We favour transparent, auditable decisions.</p></article>
+      <article class="glass card tilt"><span class="tag pop">Trust</span><h3>Verifiable systems</h3><p>Software should show its work. When our AI makes a claim, it shows the sources and reasoning behind it, so you can verify the answer yourself.</p></article>
       <article class="glass card tilt"><span class="tag pop">Longevity</span><h3>Built to last</h3><p>Clean architecture and tested code that teams can maintain for decades.</p></article>
     </div>
   </section>
+  <section style="padding-block:0">
+    <div class="btns" style="margin-top:0"><a class="btn primary" href="/team/">Meet the team ${arrow}</a><a class="btn" href="/services/">See what we do</a></div>
+  </section>
   <section>
-    <div class="split">
-      <div><p class="eyebrow">Our motto</p><h2 style="font-family:var(--deva);font-weight:400;letter-spacing:0">तकनीक से प्रगति</h2><p class="lede">Progress through technology. Built in India, for problems everywhere.</p></div>
-      <div class="btns" style="justify-content:flex-start"><a class="btn primary" href="/team/">Meet the team ${arrow}</a><a class="btn" href="/services/">See what we do</a></div>
-    </div>
+    <p class="eyebrow">Our motto</p><h2 style="font-family:var(--deva);font-weight:400;letter-spacing:0">तकनीक से प्रगति</h2><p class="lede">Moving forward through technology. Built in India, for problems everywhere.</p>
   </section>
 </div>`,
 
@@ -441,21 +432,22 @@ products: () => `
 <div class="wrap">
   <section class="hero" style="min-height:auto;padding-block:96px 48px">
     <p class="eyebrow">Our products</p>
-    <h1>Products that <em>earn trust.</em></h1>
+    <h1>Products we'd <em>stand behind.</em></h1>
     <p class="lede">Built in-house, patent-pending, and designed around a real human need: knowing what is true, and finding calm.</p>
   </section>
   <section style="padding-top:0">
     <div class="grid g2">
-      <a class="glass prod-card tilt" href="/truthbubble/" style="min-height:420px"><span class="orb tb pop" style="width:160px;height:160px"></span><span class="tag">Flagship · AI · Patent-pending</span><h3>TruthBubble AI</h3><p class="muted" style="margin:0">An AI-assisted verification layer for claims, sources, and context. It helps people and teams check what they read before they act on it.</p><span class="go">Product details →</span></a>
-      <a class="glass prod-card tilt" href="/shivastras/" style="min-height:420px"><span class="orb sh pop" style="width:160px;height:160px"></span><span class="tag">Wearable · Concept · Patent-pending</span><h3>Shivastras</h3><p class="muted" style="margin:0">A screen-free wearable concept for meditation and conscious breathing. Guidance you feel, not a screen you stare at.</p><span class="go">Product details →</span></a>
+      <a class="glass prod-card tilt" href="/truthbubble/" style="min-height:420px"><span class="orb tb pop" style="width:160px;height:160px"></span><span class="tag">Flagship · AI · Patent-pending</span><h3>TruthBubble AI</h3><p class="muted" style="margin:0">An app that verifies claims, sources, and context. It helps people and teams check what they read before they act on it.</p><span class="go">Product details →</span></a>
+      <a class="glass prod-card tilt" href="/shivastras/" style="min-height:420px"><span class="orb sh pop" style="width:160px;height:160px"></span><span class="tag">Wearable · Concept · Patent-pending</span><h3>Shivastras</h3><p class="muted" style="margin:0">A screen-free wearable and companion app for meditation and conscious breathing. Guidance you feel, not a screen you stare at.</p><span class="go">Product details →</span></a>
     </div>
   </section>
   <section>
     <div class="glass card" style="padding:clamp(28px,5vw,48px)">
       <p class="eyebrow">Partner with us</p>
-      <h2>Want this capability <em>for your product?</em></h2>
-      <p class="muted">The research, AI and hardware skills behind our products are available to partners through our services.</p>
+      <h2>Engineering like this, <em>for your product.</em></h2>
+      <p class="muted">The research, AI, and hardware skills behind our products are available to partners. We don't license our products. We build custom solutions using the same engineering capability.</p>
       <div class="btns" style="margin-top:8px"><a class="btn primary" href="/services/">Explore services ${arrow}</a><a class="btn" href="/contact/">Request a demo</a></div>
+      <p class="muted" style="margin:4px 0 0;font-size:.9rem">Request a demo: we'll schedule a 30-minute call to walk you through the product.</p>
     </div>
   </section>
 </div>`,
@@ -467,8 +459,9 @@ truthbubble: () => `
     <a class="back" href="/products/">← All products</a>
     <p class="eyebrow">Flagship product · AI</p>
     <h1>TruthBubble <em>AI</em></h1>
-    <p class="lede">An AI-assisted verification layer for claims, sources, and context. Paste a claim, and TruthBubble traces it back to where it came from and shows how well it holds up.</p>
+    <p class="lede">An AI-powered app for verifying claims, sources, and context. Paste a claim, and TruthBubble traces it back to where it came from and shows how well it holds up.</p>
     <div class="btns"><a class="btn primary" href="/contact/">Request early access ${arrow}</a><a class="btn" href="#tb-how">How it works</a></div>
+    <p class="muted" style="margin:14px 0 0;font-size:.9rem">We're opening beta access in early 2027. You'll get an invite link when your spot opens.</p>
   </section>
   <section style="padding-top:0" id="tb-how">
     <p class="eyebrow">How it works</p>
@@ -476,7 +469,7 @@ truthbubble: () => `
     <div class="flow">
       <div class="glass card tilt"><span class="k pop">Pass 1 · Extract</span><h3>Claims</h3><p>Breaks text into individual, checkable statements.</p></div>
       <div class="glass card tilt"><span class="k pop">Pass 2 · Trace</span><h3>Sources</h3><p>Finds where each claim originated and who repeated it.</p></div>
-      <div class="glass card tilt"><span class="k pop">Pass 3 · Frame</span><h3>Context</h3><p>Adds the dates, quotes and data a headline left out.</p></div>
+      <div class="glass card tilt"><span class="k pop">Pass 3 · Frame</span><h3>Context</h3><p>Adds the missing context: dates, quotes, statistics, and prior events that a headline or social post left out.</p></div>
       <div class="glass card tilt"><span class="k pop">Pass 4 · Score</span><h3>Confidence</h3><p>Shows how strongly the evidence supports the claim, with reasons.</p></div>
     </div>
   </section>
@@ -518,8 +511,9 @@ shivastras: () => `
     <a class="back" href="/products/">← All products</a>
     <p class="eyebrow">Wearable concept · Wellbeing</p>
     <h1>Shiva<em>stras</em></h1>
-    <p class="lede">A screen-free wearable concept for meditation and conscious breathing. It guides each breath with gentle pulses you feel, so your eyes can stay closed.</p>
+    <p class="lede">A screen-free wearable and companion app for meditation and conscious breathing. It guides each breath with gentle pulses you feel, so your eyes can stay closed.</p>
     <div class="btns"><a class="btn primary" href="/contact/">Join the pilot list ${arrow}</a><a class="btn" href="#sh-try">Try a breath</a></div>
+    <p class="muted" style="margin:14px 0 0;font-size:.9rem">We're planning a small pilot in 2027. You'll hear from us when we're ready to ship prototypes.</p>
   </section>
   <section style="padding-top:0" id="sh-try">
     <div class="glass breath">
@@ -528,9 +522,9 @@ shivastras: () => `
         <p class="eyebrow" style="margin:0">Breathe with the ring</p>
         <h2 style="font-size:clamp(1.6rem,3vw,2.4rem)">This is the rhythm Shivastras pulses on your wrist.</h2>
         <div class="seg" role="group" aria-label="Breathing pattern">
-          <button type="button" data-p="box" aria-pressed="true">Box 4·4·4·4</button>
-          <button type="button" data-p="calm" aria-pressed="false">Calm 4·7·8</button>
-          <button type="button" data-p="even" aria-pressed="false">Even 5·5</button>
+          <button type="button" data-p="box" aria-pressed="true">Box breathing: 4s in, 4s hold, 4s out, 4s hold</button>
+          <button type="button" data-p="calm" aria-pressed="false">Calming breath: 4s in, 7s hold, 8s out</button>
+          <button type="button" data-p="even" aria-pressed="false">Even breath: 5s in, 5s out</button>
         </div>
         <button class="btn primary" id="breathBtn" type="button">Start breathing</button>
       </div>
@@ -540,7 +534,7 @@ shivastras: () => `
     <p class="eyebrow">Design principles</p>
     <div class="grid g3">
       <article class="glass card tilt"><span class="tag pop">Screen-free</span><h3>No display, no distraction</h3><p>Haptic and light cues replace notifications and charts.</p></article>
-      <article class="glass card tilt"><span class="tag pop">Rooted</span><h3>Inspired by pranayama</h3><p>Guided patterns draw on long-standing Indian breathing practice.</p></article>
+      <article class="glass card tilt"><span class="tag pop">Rooted</span><h3>Inspired by yoga's breathing traditions</h3><p>Guided patterns draw on long-standing Indian breathing practice.</p></article>
       <article class="glass card tilt"><span class="tag pop">Private</span><h3>Your practice stays yours</h3><p>Designed to work offline, with nothing to scroll and nothing to share.</p></article>
     </div>
   </section>
@@ -570,7 +564,7 @@ services: () => `
     <p class="eyebrow">How an engagement runs</p>
     <h2 style="margin-bottom:36px">Five stages, one accountable team.</h2>
     <div class="steps">
-      <div class="step"><h3>Discover</h3><p>Market research and interviews define the problem and success.</p></div>
+      <div class="step"><h3>Discover</h3><p>Market research and interviews define the problem and what success looks like.</p></div>
       <div class="step"><h3>Prototype</h3><p>Clickable designs or hardware mock-ups validate ideas quickly.</p></div>
       <div class="step"><h3>Build</h3><p>Short sprints with a working demo at the end of each one.</p></div>
       <div class="step"><h3>Test</h3><p>Automated QA, load tests and security checks before release.</p></div>
@@ -591,7 +585,7 @@ team: () => `
 <div class="wrap">
   <section class="hero" style="min-height:auto;padding-block:96px 48px">
     <p class="eyebrow">Team</p>
-    <h1>The people <em>in the lab.</em></h1>
+    <h1>The team <em>we're building.</em></h1>
     <p class="lede">Researchers, engineers and designers who share one horizon: technology that is still useful a hundred years from now.</p>
   </section>
   <section style="padding-top:0">
@@ -604,11 +598,11 @@ team: () => `
          ["Q","QA Lead","Quality & automation","Keeps every release tested, measured and safe."]]
         .map(([i,r,t,d],n)=>`<article class="glass member tilt"><div class="face"><canvas data-seed="${n}"></canvas><span class="init pop">${i}</span></div><div class="info"><span class="tag">${t}</span><h3>${r}</h3><p>${d}</p></div></article>`).join("")}
     </div>
-    <span class="placeholder-note">Team profiles are placeholders · add names and photos</span>
+    <p class="muted" style="margin:22px 0 0">We're a small team, hiring deliberately. Meet us properly soon. In the meantime, <a href="/team/#team-careers">see open roles</a>.</p>
   </section>
   <section id="team-careers">
     <div class="split" style="align-items:start">
-      <div><p class="eyebrow">Careers</p><h2>Build the <em>next 100 years</em> with us.</h2><p class="lede">We hire curious people who like hard problems. Send your work, not just your CV.</p><div class="btns"><a class="btn primary" href="/contact/">Apply via contact ${arrow}</a></div></div>
+      <div><p class="eyebrow">Careers</p><h2>Build trusted technology for <em>the next 100 years.</em></h2><p class="lede">We hire curious people who like hard problems. Send your work, not just your CV.</p><div class="btns"><a class="btn primary" href="/contact/">Apply now ${arrow}</a></div></div>
       <div class="roles">
         <div class="role"><h3>AI / ML Engineer</h3><span>Research · Full-time</span></div>
         <div class="role"><h3>Full-stack Developer</h3><span>Engineering · Full-time</span></div>
@@ -625,7 +619,7 @@ contact: () => `
   <section class="hero" style="min-height:auto;padding-block:96px 48px">
     <p class="eyebrow">Contact us</p>
     <h1>Let's build <em>something lasting.</em></h1>
-    <p class="lede">Questions, partnerships, early access or careers. Reach the team on whichever channel suits you.</p>
+    <p class="lede">Questions, partnerships, early access, or careers. Pick the channel that fits, or fill out the form below and we'll route it to the right person.</p>
   </section>
   <section style="padding-top:0">
     <div class="split" style="align-items:start">
@@ -650,10 +644,31 @@ contact: () => `
         <label for="cmsg">Message<textarea id="cmsg" required placeholder="What are you building, and by when?"></textarea></label>
         <p class="muted" id="cerr" style="margin:0;font-size:.88rem" hidden></p>
         <input type="text" id="choney" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-        <button class="btn primary" type="submit" id="csend" style="justify-self:start">Send enquiry ${arrow}</button>
+        <button class="btn primary" type="submit" id="csend" style="justify-self:start">Send enquiry</button>
+        <p class="muted" style="margin:0;font-size:.85rem">We use your details only to reply to your enquiry. We don't share your data with third parties. See our <a href="/privacy/">privacy policy</a>.</p>
         <div id="cok" class="draft" hidden role="status"></div>
         <div id="cout" hidden style="display:grid;gap:12px"><p class="muted" style="margin:0;font-size:.9rem">We couldn't send your enquiry just now. Your message is below. Send it by WhatsApp or email instead.</p><div class="draft" id="cdraft"></div><div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="chip" id="ccopy">Copy message</button><a class="chip" id="cwa" target="_blank" rel="noopener">Send via WhatsApp ↗</a><a class="chip" id="cmailto">Send via email</a></div></div>
       </form>
+    </div>
+  </section>
+</div>`,
+
+/* ---------------- PRIVACY ---------------- */
+privacy: () => `
+<div class="wrap">
+  <section class="hero" style="min-height:auto;padding-block:96px 32px">
+    <p class="eyebrow">Privacy policy</p>
+    <h1>Your data, <em>in plain words.</em></h1>
+    <p class="lede">This page explains what Tabutech Labs Pvt Ltd collects through this website, why, and what you can ask us to do with it. Last updated: 5 December 2026.</p>
+  </section>
+  <section style="padding-top:0">
+    <div class="glass card" style="padding:clamp(28px,5vw,48px);gap:28px">
+      <div><h3>What we collect</h3><p>When you send the contact form, we receive your name, email address, phone number (if you add one), the topic you pick and your message. If you message us on WhatsApp, email or phone, we receive whatever you choose to send through that channel. We do not use analytics, advertising trackers or marketing cookies on this site.</p></div>
+      <div><h3>Why we use it</h3><p>We use your details only to reply to your enquiry and to follow up on the topic you raised, such as a project, early access, a pilot or a job application. We don't sell your data, and we don't share it with third parties for their own purposes.</p></div>
+      <div><h3>Services that help us run the site</h3><p>A few providers handle data on our behalf so the site works: FormSubmit (formsubmit.co) delivers contact form messages to our inbox, Google (Gmail and Google Fonts) hosts our email and the site's fonts, GitHub Pages hosts the website, and WhatsApp (Meta) carries chats you start with us. These providers may process technical data such as your IP address under their own privacy terms.</p></div>
+      <div><h3>How long we keep it</h3><p>We keep enquiries for as long as we need them to respond and to manage any work or application that follows. When they are no longer needed, we delete them.</p></div>
+      <div><h3>Your rights</h3><p>You can ask us to show you the personal data we hold about you, correct it, or delete it. You can also withdraw your consent to us contacting you at any time. Email us and we'll respond promptly.</p></div>
+      <div><h3>Contact</h3><p>For any privacy question or request, write to <a href="mailto:${EMAIL}">${EMAIL}</a>.</p></div>
     </div>
   </section>
 </div>`
@@ -661,10 +676,10 @@ contact: () => `
 
 /* ---------------- router ---------------- */
 const app = document.getElementById("app");
-const sceneOf = {home:"origin",about:"helix",products:"pair",truthbubble:"bubble",shivastras:"breath",services:"lattice",team:"constellation",contact:"wave"};
+const sceneOf = {home:"origin",about:"helix",products:"pair",truthbubble:"bubble",shivastras:"breath",services:"lattice",team:"constellation",contact:"wave",privacy:"wave"};
 const navOf = {truthbubble:"products",shivastras:"products"};
 let current = null;
-const TITLES={home:"Tabutech Labs",about:"About · Tabutech Labs",products:"Products · Tabutech Labs",truthbubble:"TruthBubble AI · Tabutech Labs",shivastras:"Shivastras · Tabutech Labs",services:"Services · Tabutech Labs",team:"Team · Tabutech Labs",contact:"Contact · Tabutech Labs"};
+const TITLES={home:"Tabutech Labs",about:"About · Tabutech Labs",products:"Products · Tabutech Labs",truthbubble:"TruthBubble AI · Tabutech Labs",shivastras:"Shivastras · Tabutech Labs",services:"Services · Tabutech Labs",team:"Team · Tabutech Labs",contact:"Contact · Tabutech Labs",privacy:"Privacy policy · Tabutech Labs"};
 const pageOfHref=href=>{const p=href.split("#")[0].replace(/\/+$/,"").split("/").pop();return pages[p]?p:"home";};
 // old links like tabutechlabs.com/#about move to /about/
 function route(){
@@ -787,7 +802,7 @@ function bindPage(h){
         document.getElementById("cwa").href="https://wa.me/919971861492?text="+encodeURIComponent(body);
         document.getElementById("cmailto").href=`mailto:${EMAIL}?subject=${encodeURIComponent(t)}&body=${encodeURIComponent(body)}`;
         out.hidden=false;
-      }finally{btn.disabled=false;btn.innerHTML="Send enquiry "+arrow;}
+      }finally{btn.disabled=false;btn.textContent="Send enquiry";}
     });
     document.getElementById("ccopy").addEventListener("click",()=>copy(document.getElementById("cdraft").textContent,document.getElementById("cdraft")));
   }

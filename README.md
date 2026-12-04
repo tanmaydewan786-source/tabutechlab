@@ -3,7 +3,7 @@
 Static site for https://tabutechlabs.com, hosted on GitHub Pages.
 
 ## Files
-- Clean URLs, no `.html`: `/`, `/about/`, `/products/`, `/truthbubble/`, `/shivastras/`, `/services/`, `/team/`, `/contact/`
+- Clean URLs, no `.html`: `/`, `/about/`, `/products/`, `/truthbubble/`, `/shivastras/`, `/services/`, `/team/`, `/contact/`, `/privacy/`
 - Each folder holds an `index.html` (same site, with its own title and description for search engines)
 - `404.html`: shown for unknown addresses
 - Editing tip: a change to the site must be made in every `index.html` (or ask Claude to regenerate them)
